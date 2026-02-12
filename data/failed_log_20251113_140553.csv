@@ -1,0 +1,222 @@
+row,kode_barang,zona,error
+8001,567.KM.B00016,4,Item '567.KM.B00016' tidak ditemukan di m_item.old_code
+8002,567.KM.B00016,5,Item '567.KM.B00016' tidak ditemukan di m_item.old_code
+8003,567.KM.B00016,6,Item '567.KM.B00016' tidak ditemukan di m_item.old_code
+8004,567.KM.B00017,1,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8005,567.KM.B00017,2,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8006,567.KM.B00017,3,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8007,567.KM.B00017,4,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8008,567.KM.B00017,5,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8009,567.KM.B00017,6,Item '567.KM.B00017' tidak ditemukan di m_item.old_code
+8010,567.KM.B00018,1,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8011,567.KM.B00018,2,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8012,567.KM.B00018,3,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8013,567.KM.B00018,4,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8014,567.KM.B00018,5,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8015,567.KM.B00018,6,Item '567.KM.B00018' tidak ditemukan di m_item.old_code
+8016,567.KM.B00019,1,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8017,567.KM.B00019,2,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8018,567.KM.B00019,3,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8019,567.KM.B00019,4,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8020,567.KM.B00019,5,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8021,567.KM.B00019,6,Item '567.KM.B00019' tidak ditemukan di m_item.old_code
+8022,567.KM.C00001,1,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8023,567.KM.C00001,2,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8024,567.KM.C00001,3,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8025,567.KM.C00001,4,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8026,567.KM.C00001,5,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8027,567.KM.C00001,6,Item '567.KM.C00001' tidak ditemukan di m_item.old_code
+8028,567.KM.E00001,1,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8029,567.KM.E00001,2,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8030,567.KM.E00001,3,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8031,567.KM.E00001,4,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8032,567.KM.E00001,5,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8033,567.KM.E00001,6,Item '567.KM.E00001' tidak ditemukan di m_item.old_code
+8034,567.KM.G00001,1,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8035,567.KM.G00001,2,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8036,567.KM.G00001,3,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8037,567.KM.G00001,4,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8038,567.KM.G00001,5,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8039,567.KM.G00001,6,Item '567.KM.G00001' tidak ditemukan di m_item.old_code
+8044,567.KM.I00001,5,Zona '5' tidak ditemukan
+8045,567.KM.I00001,6,Zona '6' tidak ditemukan
+8050,567.KM.I00002,5,Zona '5' tidak ditemukan
+8051,567.KM.I00002,6,Zona '6' tidak ditemukan
+8056,567.KM.I00003,5,Zona '5' tidak ditemukan
+8057,567.KM.I00003,6,Zona '6' tidak ditemukan
+8062,567.KM.I00004,5,Zona '5' tidak ditemukan
+8063,567.KM.I00004,6,Zona '6' tidak ditemukan
+8068,567.KM.I00005,5,Zona '5' tidak ditemukan
+8069,567.KM.I00005,6,Zona '6' tidak ditemukan
+8074,567.KM.I00006,5,Zona '5' tidak ditemukan
+8075,567.KM.I00006,6,Zona '6' tidak ditemukan
+8080,567.KM.I00007,5,Zona '5' tidak ditemukan
+8081,567.KM.I00007,6,Zona '6' tidak ditemukan
+8086,567.KM.I00008,5,Zona '5' tidak ditemukan
+8087,567.KM.I00008,6,Zona '6' tidak ditemukan
+8092,567.KM.I00009,5,Zona '5' tidak ditemukan
+8093,567.KM.I00009,6,Zona '6' tidak ditemukan
+8098,567.KM.I00010,5,Zona '5' tidak ditemukan
+8099,567.KM.I00010,6,Zona '6' tidak ditemukan
+8104,567.KM.I00011,5,Zona '5' tidak ditemukan
+8105,567.KM.I00011,6,Zona '6' tidak ditemukan
+8110,567.KM.I00012,5,Zona '5' tidak ditemukan
+8111,567.KM.I00012,6,Zona '6' tidak ditemukan
+8112,567.KM.I00013,1,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8113,567.KM.I00013,2,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8114,567.KM.I00013,3,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8115,567.KM.I00013,4,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8116,567.KM.I00013,5,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8117,567.KM.I00013,6,Item '567.KM.I00013' tidak ditemukan di m_item.old_code
+8118,567.KM.I00014,1,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8119,567.KM.I00014,2,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8120,567.KM.I00014,3,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8121,567.KM.I00014,4,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8122,567.KM.I00014,5,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8123,567.KM.I00014,6,Item '567.KM.I00014' tidak ditemukan di m_item.old_code
+8124,567.KM.I00015,1,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8125,567.KM.I00015,2,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8126,567.KM.I00015,3,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8127,567.KM.I00015,4,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8128,567.KM.I00015,5,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8129,567.KM.I00015,6,Item '567.KM.I00015' tidak ditemukan di m_item.old_code
+8130,567.KM.I00016,1,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8131,567.KM.I00016,2,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8132,567.KM.I00016,3,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8133,567.KM.I00016,4,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8134,567.KM.I00016,5,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8135,567.KM.I00016,6,Item '567.KM.I00016' tidak ditemukan di m_item.old_code
+8136,567.KM.I00017,1,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8137,567.KM.I00017,2,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8138,567.KM.I00017,3,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8139,567.KM.I00017,4,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8140,567.KM.I00017,5,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8141,567.KM.I00017,6,Item '567.KM.I00017' tidak ditemukan di m_item.old_code
+8146,567.KM.M00001,5,Zona '5' tidak ditemukan
+8147,567.KM.M00001,6,Zona '6' tidak ditemukan
+8148,567.KM.M00002,1,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8149,567.KM.M00002,2,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8150,567.KM.M00002,3,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8151,567.KM.M00002,4,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8152,567.KM.M00002,5,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8153,567.KM.M00002,6,Item '567.KM.M00002' tidak ditemukan di m_item.old_code
+8154,567.KM.M00003,1,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8155,567.KM.M00003,2,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8156,567.KM.M00003,3,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8157,567.KM.M00003,4,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8158,567.KM.M00003,5,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8159,567.KM.M00003,6,Item '567.KM.M00003' tidak ditemukan di m_item.old_code
+8164,567.KM.P00001,5,Zona '5' tidak ditemukan
+8165,567.KM.P00001,6,Zona '6' tidak ditemukan
+8170,567.KM.P00002,5,Zona '5' tidak ditemukan
+8171,567.KM.P00002,6,Zona '6' tidak ditemukan
+8176,567.KM.P00003,5,Zona '5' tidak ditemukan
+8177,567.KM.P00003,6,Zona '6' tidak ditemukan
+8182,567.KM.P00004,5,Zona '5' tidak ditemukan
+8183,567.KM.P00004,6,Zona '6' tidak ditemukan
+8188,567.KM.P00005,5,Zona '5' tidak ditemukan
+8189,567.KM.P00005,6,Zona '6' tidak ditemukan
+8194,567.KM.P00006,5,Zona '5' tidak ditemukan
+8195,567.KM.P00006,6,Zona '6' tidak ditemukan
+8200,567.KM.P00007,5,Zona '5' tidak ditemukan
+8201,567.KM.P00007,6,Zona '6' tidak ditemukan
+8206,567.KM.P00008,5,Zona '5' tidak ditemukan
+8207,567.KM.P00008,6,Zona '6' tidak ditemukan
+8212,567.KM.P00009,5,Zona '5' tidak ditemukan
+8213,567.KM.P00009,6,Zona '6' tidak ditemukan
+8218,567.KM.P00010,5,Zona '5' tidak ditemukan
+8219,567.KM.P00010,6,Zona '6' tidak ditemukan
+8224,567.KM.P00011,5,Zona '5' tidak ditemukan
+8225,567.KM.P00011,6,Zona '6' tidak ditemukan
+8230,567.KM.P00012,5,Zona '5' tidak ditemukan
+8231,567.KM.P00012,6,Zona '6' tidak ditemukan
+8236,567.KM.P00013,5,Zona '5' tidak ditemukan
+8237,567.KM.P00013,6,Zona '6' tidak ditemukan
+8242,567.KM.P00014,5,Zona '5' tidak ditemukan
+8243,567.KM.P00014,6,Zona '6' tidak ditemukan
+8248,567.KM.P00015,5,Zona '5' tidak ditemukan
+8249,567.KM.P00015,6,Zona '6' tidak ditemukan
+8254,567.KM.P00016,5,Zona '5' tidak ditemukan
+8255,567.KM.P00016,6,Zona '6' tidak ditemukan
+8260,567.KM.P00017,5,Zona '5' tidak ditemukan
+8261,567.KM.P00017,6,Zona '6' tidak ditemukan
+8266,567.KM.P00018,5,Zona '5' tidak ditemukan
+8267,567.KM.P00018,6,Zona '6' tidak ditemukan
+8272,567.KM.P00019,5,Zona '5' tidak ditemukan
+8273,567.KM.P00019,6,Zona '6' tidak ditemukan
+8278,567.KM.P00020,5,Zona '5' tidak ditemukan
+8279,567.KM.P00020,6,Zona '6' tidak ditemukan
+8284,567.KM.P00021,5,Zona '5' tidak ditemukan
+8285,567.KM.P00021,6,Zona '6' tidak ditemukan
+8290,567.KM.P00022,5,Zona '5' tidak ditemukan
+8291,567.KM.P00022,6,Zona '6' tidak ditemukan
+8296,567.KM.P00023,5,Zona '5' tidak ditemukan
+8297,567.KM.P00023,6,Zona '6' tidak ditemukan
+8302,567.KM.P00024,5,Zona '5' tidak ditemukan
+8303,567.KM.P00024,6,Zona '6' tidak ditemukan
+8308,567.KM.P00025,5,Zona '5' tidak ditemukan
+8309,567.KM.P00025,6,Zona '6' tidak ditemukan
+8314,567.KM.P00026,5,Zona '5' tidak ditemukan
+8315,567.KM.P00026,6,Zona '6' tidak ditemukan
+8320,567.KM.P00027,5,Zona '5' tidak ditemukan
+8321,567.KM.P00027,6,Zona '6' tidak ditemukan
+8326,567.KM.P00028,5,Zona '5' tidak ditemukan
+8327,567.KM.P00028,6,Zona '6' tidak ditemukan
+8332,567.KM.P00029,5,Zona '5' tidak ditemukan
+8333,567.KM.P00029,6,Zona '6' tidak ditemukan
+8338,567.KM.P00030,5,Zona '5' tidak ditemukan
+8339,567.KM.P00030,6,Zona '6' tidak ditemukan
+8344,567.KM.P00031,5,Zona '5' tidak ditemukan
+8345,567.KM.P00031,6,Zona '6' tidak ditemukan
+8350,567.KM.P00032,5,Zona '5' tidak ditemukan
+8351,567.KM.P00032,6,Zona '6' tidak ditemukan
+8356,567.KM.P00033,5,Zona '5' tidak ditemukan
+8357,567.KM.P00033,6,Zona '6' tidak ditemukan
+8362,567.KM.P00034,5,Zona '5' tidak ditemukan
+8363,567.KM.P00034,6,Zona '6' tidak ditemukan
+8368,567.KM.P00035,5,Zona '5' tidak ditemukan
+8369,567.KM.P00035,6,Zona '6' tidak ditemukan
+8374,567.KM.P00036,5,Zona '5' tidak ditemukan
+8375,567.KM.P00036,6,Zona '6' tidak ditemukan
+8380,567.KM.P00037,5,Zona '5' tidak ditemukan
+8381,567.KM.P00037,6,Zona '6' tidak ditemukan
+8386,567.KM.P00038,5,Zona '5' tidak ditemukan
+8387,567.KM.P00038,6,Zona '6' tidak ditemukan
+8392,567.KM.P00039,5,Zona '5' tidak ditemukan
+8393,567.KM.P00039,6,Zona '6' tidak ditemukan
+8398,567.KM.P00040,5,Zona '5' tidak ditemukan
+8399,567.KM.P00040,6,Zona '6' tidak ditemukan
+8404,567.KM.P00041,5,Zona '5' tidak ditemukan
+8405,567.KM.P00041,6,Zona '6' tidak ditemukan
+8410,567.KM.P00042,5,Zona '5' tidak ditemukan
+8411,567.KM.P00042,6,Zona '6' tidak ditemukan
+8416,567.KM.P00043,5,Zona '5' tidak ditemukan
+8417,567.KM.P00043,6,Zona '6' tidak ditemukan
+8422,567.KM.P00044,5,Zona '5' tidak ditemukan
+8423,567.KM.P00044,6,Zona '6' tidak ditemukan
+8428,567.KM.P00045,5,Zona '5' tidak ditemukan
+8429,567.KM.P00045,6,Zona '6' tidak ditemukan
+8434,567.KM.P00046,5,Zona '5' tidak ditemukan
+8435,567.KM.P00046,6,Zona '6' tidak ditemukan
+8440,567.KM.P00047,5,Zona '5' tidak ditemukan
+8441,567.KM.P00047,6,Zona '6' tidak ditemukan
+8446,567.KM.P00048,5,Zona '5' tidak ditemukan
+8447,567.KM.P00048,6,Zona '6' tidak ditemukan
+8452,567.KM.P00049,5,Zona '5' tidak ditemukan
+8453,567.KM.P00049,6,Zona '6' tidak ditemukan
+8458,567.KM.P00050,5,Zona '5' tidak ditemukan
+8459,567.KM.P00050,6,Zona '6' tidak ditemukan
+8464,567.KM.P00051,5,Zona '5' tidak ditemukan
+8465,567.KM.P00051,6,Zona '6' tidak ditemukan
+8470,567.KM.P00052,5,Zona '5' tidak ditemukan
+8471,567.KM.P00052,6,Zona '6' tidak ditemukan
+8476,567.KM.P00053,5,Zona '5' tidak ditemukan
+8477,567.KM.P00053,6,Zona '6' tidak ditemukan
+8482,567.KM.P00054,5,Zona '5' tidak ditemukan
+8483,567.KM.P00054,6,Zona '6' tidak ditemukan
+8488,567.KM.P00055,5,Zona '5' tidak ditemukan
+8489,567.KM.P00055,6,Zona '6' tidak ditemukan
+8494,567.KM.P00056,5,Zona '5' tidak ditemukan
+8495,567.KM.P00056,6,Zona '6' tidak ditemukan
+8500,567.KM.P00057,5,Zona '5' tidak ditemukan
+8501,567.KM.P00057,6,Zona '6' tidak ditemukan

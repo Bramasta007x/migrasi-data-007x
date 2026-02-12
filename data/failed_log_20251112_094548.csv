@@ -1,0 +1,12 @@
+city,zone,error
+KABUPATEN BANDUNG,ZONA 1,"{""processed_time"":0.15665,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN BANDUNG BARAT,ZONA 1,"{""processed_time"":0.22025,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN BEKASI,ZONA 1,"{""processed_time"":0.14987,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN BOGOR,ZONA 1,"{""processed_time"":0.15855,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN CIAMIS,ZONA 1,"{""processed_time"":0.14542,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN CIANJUR,ZONA 1,"{""processed_time"":0.13989,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN CIREBON,ZONA 1,"{""processed_time"":0.14292,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN GARUT,ZONA 1,"{""processed_time"":0.16586,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN INDRAMAYU,ZONA 1,"{""processed_time"":0.16487,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN KARAWANG,ZONA 1,"{""processed_time"":0.15247,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"
+KABUPATEN KUNINGAN,ZONA 1,"{""processed_time"":0.13608,""code"":500,""message"":""Undefined array key \""group\"" => file: m_gen line: 42""}"

@@ -1,0 +1,5 @@
+city,zone,error
+KOTA SURABAYA,ZONA 1,"{""message"":""update data failed"",""success"":[],""errors"":[""Tidak dapat menambahkan data general dengan group, key dan value yang sama""],""processed_time"":0.17476}"
+KOTA BONTANG,ZONA 4,"{""message"":""update data failed"",""success"":[],""errors"":[""Tidak dapat menambahkan data general dengan group, key dan value yang sama""],""processed_time"":0.14563}"
+KOTA BATAM,ZONA 4,CITY tidak ditemukan
+KOTA DUMAI,ZONA 3,CITY tidak ditemukan

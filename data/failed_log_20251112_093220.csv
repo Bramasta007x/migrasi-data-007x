@@ -1,0 +1,12 @@
+group,value1,key3,key4,is_active,_method,status,error
+CITY,KABUPATEN BANDUNG,9484,79,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN BANDUNG BARAT,9484,80,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN BEKASI,9484,81,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN BOGOR,9484,82,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN CIAMIS,9484,83,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN CIANJUR,9484,84,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN CIREBON,9484,85,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN GARUT,9484,86,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN INDRAMAYU,9484,87,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN KARAWANG,9484,88,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237
+CITY,KABUPATEN KUNINGAN,9484,89,True,PUT,FAIL,Maybe Server Error => file: RoutesRequests line: 237

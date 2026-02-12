@@ -1,0 +1,5 @@
+district,error,status_code
+KABUPATEN ACEH BARAT,"{""processed_time"":0.17545,""code"":422,""message"":""Maaf data belum valid, silahkan dikoreksi"",""errors"":{""key1"":[""Ini harus berisi sebuah string.""]},""resource"":""m_gen""}",422
+KABUPATEN ACEH BARAT DAYA,"{""processed_time"":0.13881,""code"":422,""message"":""Maaf data belum valid, silahkan dikoreksi"",""errors"":{""key1"":[""Ini harus berisi sebuah string.""]},""resource"":""m_gen""}",422
+KABUPATEN ACEH BESAR,"{""processed_time"":0.1457,""code"":422,""message"":""Maaf data belum valid, silahkan dikoreksi"",""errors"":{""key1"":[""Ini harus berisi sebuah string.""]},""resource"":""m_gen""}",422
+KABUPATEN ACEH JAYA,"{""processed_time"":0.12981,""code"":422,""message"":""Maaf data belum valid, silahkan dikoreksi"",""errors"":{""key1"":[""Ini harus berisi sebuah string.""]},""resource"":""m_gen""}",422

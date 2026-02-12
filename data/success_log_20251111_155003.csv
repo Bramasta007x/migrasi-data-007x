@@ -1,0 +1,3 @@
+group,code,value1,is_active,detail,zona_code,api_status,existing_id,total_cities
+wilayah,ZONA 4,ZONA 4,1,"[{'id': 3865}, {'id': 3972}]",4,SKIPPED_EXISTS,9488,2
+wilayah,ZONA 5,ZONA 5,1,[{'id': 3878}],5,SKIPPED_EXISTS,9489,1
